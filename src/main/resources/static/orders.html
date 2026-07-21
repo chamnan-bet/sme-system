@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Orders · SME Sales Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <script>
+    window.PAGE = "orders";
+    window.PAGE_META = { title: "Orders", subtitle: "All sales transactions", search: "Search orders or customers…" };
+  </script>
+
+  <div class="app">
+    <div id="sidebar"></div>
+    <main class="main">
+      <div id="topbar"></div>
+      <div class="content">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">Orders</div>
+              <div class="card-sub" id="ordCount"></div>
+            </div>
+            <div class="card-actions">
+              <div class="menu-wrap">
+                <button class="btn btn-outline" id="periodBtn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span id="periodLabel">This Month</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+                <div class="menu" id="periodMenu"></div>
+              </div>
+              <div class="menu-wrap">
+                <button class="btn btn-outline" id="statusBtn"><span id="statusLabel">All Status</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+                <div class="menu" id="statusMenu"></div>
+              </div>
+            </div>
+          </div>
+          <div class="thead ord-cols"><span>Order ID</span><span>Date</span><span>Customer</span><span class="right">Total</span><span class="center">Status</span><span></span></div>
+          <div id="ordRows"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Order detail drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <div>
+        <div class="modal-title" id="dOrderId">ORD-—</div>
+        <div class="modal-sub" id="dOrderDate">—</div>
+      </div>
+      <button class="modal-close" id="drawerClose" style="margin-left:auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="drawer-body">
+      <dl class="dl">
+        <dt>Customer</dt><dd id="dCustomer">—</dd>
+        <dt>Date</dt><dd id="dDate">—</dd>
+        <dt>Status</dt><dd id="dStatus">—</dd>
+        <dt>Payment</dt><dd id="dPayment">—</dd>
+      </dl>
+      <div class="sec-label">Items</div>
+      <div id="dItems"></div>
+      <dl class="dl" style="margin-top:18px">
+        <dt>Subtotal</dt><dd id="dSubtotal" class="num">—</dd>
+        <dt>Tax</dt><dd id="dTax" class="num">—</dd>
+        <dt style="font-size:14px;color:#334155">Total</dt><dd id="dTotal" class="num" style="font-size:16px">—</dd>
+      </dl>
+    </div>
+    <div class="drawer-foot">
+      <button class="btn btn-ghost" style="flex:1;justify-content:center" id="drawerCancel">Close</button>
+      <button class="btn btn-primary" style="flex:1;justify-content:center" id="drawerPrint">Print Receipt</button>
+    </div>
+  </aside>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/orders.js"></script>
+</body>
+</html>

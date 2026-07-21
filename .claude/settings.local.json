@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export SCRATCH=\"/c/Users/betc01/AppData/Local/Temp/claude/c--Users-betc01-Documents-Sample-learning-JAVA-sme-system/6b615ee5-78e1-4f12-b044-65873db6eb38/scratchpad\")",
+      "Bash(export PROJ=\"/c/Users/betc01/Documents/Sample/learning/JAVA/sme-system/src/main/resources/static\")",
+      "Bash(node -e ' *)",
+      "Bash(node /c/Users/betc01/AppData/Local/Temp/claude/c--Users-betc01-Documents-Sample-learning-JAVA-sme-system/6b615ee5-78e1-4f12-b044-65873db6eb38/scratchpad/cdp2.js ws://localhost:9333/devtools/page/207F9D0C3CF508D0F59EA8ADB2C1D398 /c/Users/betc01/AppData/Local/Temp/claude/c--Users-betc01-Documents-Sample-learning-JAVA-sme-system/6b615ee5-78e1-4f12-b044-65873db6eb38/scratchpad/inv_broken_modal.png ' *)"
+    ]
+  }
+}
